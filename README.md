@@ -6,7 +6,7 @@ I'm a **Geoinformatics Engineer (BSc)** currently pursuing a **Master's degree i
 
 🗺️ **GIS & Maps:** Turning raw GNSS/GPS streams, vector tiles, and spatial datasets into responsive, real-world map experiences.
 
-⛏️ **Main Passion Project:** Co-developing **[Map Miner](https://play.google.com/store/apps/details?id=com.patrykkusper.mapminer)** alongside **[@Pstryk1](https://github.com/Pstryk1)** — a live Android map exploration app on Google Play.
+⛏️ **Main Passion Project:** Co-developing **[Map Miner](http://play.google.com/store/apps/details?id=com.pkmksoft.worldexplorer)** alongside **[@Pstryk1](https://github.com/Pstryk1)** — a live Android map exploration app on Google Play.
 
 🚀 **Currently open to:** Junior / Internship opportunities in **Mobile Development** or **GIS / Geospatial Software Engineering**.
 
