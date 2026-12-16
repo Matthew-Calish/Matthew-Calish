@@ -21,7 +21,7 @@ I'm a **Geoinformatics Engineer (BSc)** currently pursuing a **Master's degree i
 ![React Native](https://img.shields.io/badge/React_Native-61DAFB?style=for-the-badge&logo=react&logoColor=black)
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![Android SDK](https://img.shields.io/badge/Android_SDK-3DDC84?style=for-the-badge&logo=android&logoColor=black)
+![Android SDK](https://img.shields.io/badge/Android_SDK-3DDC84?style=for-the-badge&logo=android&logoColor=white)
 ![Gradle](https://img.shields.io/badge/Gradle-146C78?style=for-the-badge&logo=gradle&logoColor=white)
 ![Coroutines](https://img.shields.io/badge/Coroutines-6D28D9?style=for-the-badge&logo=kotlin&logoColor=white)
 ![Hilt](https://img.shields.io/badge/Hilt-E53935?style=for-the-badge&logo=android&logoColor=white)
